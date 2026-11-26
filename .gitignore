@@ -1,0 +1,9 @@
+output/*
+!output/.gitkeep
+.env
+.env.*
+auth.json
+*.key
+*.pem
+.DS_Store
+private/
